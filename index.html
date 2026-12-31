@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="fa"  dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جاب فایندر</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+<link rel="stylesheet" href="./output.css">
+</head>
+<body class="bg-background-light   text-[#111418]  dark:bg-background-dark
+  dark:text-white  font-sans min-h-screen  flex  flex-col  overflow-x-hidden">
+
+   
+<nav class="sticky top-0  z-50  w-full  bg-white dark:bg-[#1a2632] 
+ border-b border-solid border-[#e5e7eb] dark:border-[#2a3b4d]">
+ <div  class="max-w-[1280px]  mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex  items-center  justify-between  h-16">
+         <!--logo-->
+         <div  class="flex  items-center  gap-2">
+            <div  class="size-8 bg-primary  rounded-lg  flex  items-center  justify-center text-white">
+                <span class="material-symbols-outlined">work</span>
+            </div>
+            <span  class="text-xl  font-bold">جاب فایندر</span>
+         </div>
+         <!--Desktop menu-->
+         <div  class="hidden md:flex items-center gap-8">
+            <a href="#"  class="text-sm  font-medium hover:text-primary">فرصت های شغلی</a>
+            <a href="#"  class="text-sm  font-medium hover:text-primary">شرکتها</a>
+            <a href="#"  class="text-sm  font-medium hover:text-primary">وبلاگ</a>
+         </div>
+         <!-- CTA Buttons-->
+       <div  class="flex items-center gap-4">
+         <a href=""  class="hidden sm:block text-sm font-medium text-gray-500  hover:text-gray-900
+         dark:text-gray-400 dark:hover:text-white">ورود/ثبت نام</a>
+         <button class="bg-primary hover:bg-primary-dark  
+         text-white text-sm font-bold  px-4  py-2  rounded-lg  flex items-center  gap-2  shadow-md  hover:shadow-lg">
+           <span  class="material-symbols-outlined  text-[20px]">add_circle</span>
+           <sapn>ثبت آگهی</sapn>
+        </button>
+       </div>
+    </div>
+ </div>
+
+
+</nav>
+
+<!--hero section-->
+<header  class="bg-white  dark:bg-[#1a2632]  py-16  lg:py-24 overflow-x-hidden">
+  <div class="relative  max-w-[1280px]  mx-auto  px-4  sm:px-6  lg:px-8  flex  flex-col  items-center  text-center">
+       <div class="inline-flex   items-center gap-2  bg-blue-50  
+       dark:bg-blue-900/30 text-primary  px-3 py-1 rounded-full text-xs font-bold  mb-6 border border-blue-100 dark:border-blue-800">
+         <span  class="relative  flex  size-2">
+             <span  class="animate-ping absolute  inline-flex size-full rounded-full  bg-primary  opacity-75"></span>
+             <span class="inline-flex  rounded-full  size-2  bg-primary"></span>
+         </span>
+          بیش از 10000 موقعیت شغلی فعال
+       </div>
+       <h1  class="text-3xl md:text-4xl lg:text-5xl  font-black  text-[#111418]  dark:text-white  mb-6">شغل رویایی تان را <span   class="text-primary">همین امروز</span>پیدا کنید</h1>
+      <p  class="text-lg text-gray-600 dark:text-gray-300 mb-10 max-w-2xl">بهترین  فرصت های شغلی در معتبرترین شرکت های ایران را جستجو کنید</p>
+       <!--search box-->
+      <div  class="w-full max-w-4xl  bg-white dark:bg-[#1f2b37]  p-3 rounded-2xl  shadow-xl  border  border-gray-100
+      dark:border-gray-700  flex flex-col  md:flex-row  gap-3">
+       <div  class="flex-1  relative  group">
+          <div class="absolute  inset-y-0  right-3 flex  items-center 
+          pointer-events-none text-gray-400 group-focus-within:text-primary">
+              <span  class="material-symbols-outlined">search</span>
+          </div>
+          <input    placeholder="عنوان شغلی یا شرکت"   class="w-full h-12 pr-10  pl-4  bg-gray-50  dark:bg-[#2a3b4d]  border-transparent  focus:border-primary  focus:ring-0
+          rounded-lg  text-sm  dark:text-white  placeholder:text-gray-400   dark:placeholder:text-gray-500"  type="text">
+       </div>
+       <div   class="flex-1  relative  group">
+             <div class="absolute  inset-y-0  right-3 flex  items-center 
+          pointer-events-none text-gray-400 group-focus-within:text-primary">
+              <span  class="material-symbols-outlined">category</span>
+          </div>
+          <select  class="w-full h-12 pr-10  pl-4  appearance-none bg-gray-50  dark:bg-[#2a3b4d]  border-transparent
+            focus:border-primary  focus:ring-0 rounded-lg  text-sm  dark:text-white  placeholder:text-gray-400   dark:placeholder:text-gray-500">
+               <option  value=""   disabled   selected>دسته بندی شغلی</option>
+               <option  value="dev">برنامه نویسی</option>
+               <option  value="design">گرافیک</option>
+               <option  value="marketing">مارکتینگ</option>
+               <option  value="acoountant">حسابداری</option>
+          </select>
+           <div  class="absolute  inset-y-0  left-3  flex items-center pointer-events-none
+               text-gray-400">
+             <span   class="material-symbols-outlined  text-sm">expand_more</span>
+          </div>
+       </div>
+
+        <div   class="flex-1  relative  group">
+             <div class="absolute  inset-y-0  right-3 flex  items-center 
+          pointer-events-none text-gray-400 group-focus-within:text-primary">
+              <span  class="material-symbols-outlined">category</span>
+          </div>
+          <select  class="w-full h-12 pr-10  pl-4  appearance-none bg-gray-50  dark:bg-[#2a3b4d]  border-transparent
+            focus:border-primary  focus:ring-0 rounded-lg  text-sm  dark:text-white  placeholder:text-gray-400   dark:placeholder:text-gray-500">
+               <option  value=""   disabled   selected>همه ی شهرها</option>
+               <option  value="dev">تهران</option>
+               <option  value="dev">مشهد</option>
+               <option  value="dev">شیراز</option>
+               <option  value="dev">یزد</option>
+          </select>
+          <div  class="absolute  inset-y-0  left-3  flex items-center pointer-events-none
+               text-gray-400">
+             <span   class="material-symbols-outlined  text-sm">expand_more</span>
+          </div>
+       </div>
+       <button  class="bg-primary  hover:bg-primary-dark  text-white  font-bold h-12  px-8  rounded-lg  shadow-blue-200  
+       dark:shadow-none   flex items-center  justify-center  gap-2  w-full  md:w-auto">
+        <span>جستجو</span>
+       </button>
+
+      </div>
+      <div  class="mt-6 flex flex-wrap  justify-center  gap-3  text-sm  text-gray-500  dark:text-gray-400">
+         <span>جستجوهای محبوب:</span>
+         <a href="#"  class="text-primary  hover:underline">برنامه نویس ری اکت</a>
+         <span  class="text-gray-300   dark:text-gray-600">*</span>
+
+         <a href="#"  class="text-primary  hover:underline">مدیر محصول</a>
+         <span  class="text-gray-300   dark:text-gray-600">*</span>
+
+         <a href="#"  class="text-primary  hover:underline">حسابدار ارشد</a>
+         <span  class="text-gray-300   dark:text-gray-600">*</span>
+
+         <a href="#"  class="text-primary  hover:underline">کارشناس فروش</a>
+        
+      </div>
+
+    </div>
+</header>
+
+<!--popular categories-->
+    
+<section  class="py-16  bg-background-light  dark:bg-background-dark">
+   <div  class="max-w-[1280px]  mx-auto  px-4 sm:px-6 lg:px-8">
+       <h2  class="text-2xl font-bold  mb-4 text-[#111418]  dark:text-white">دسته بندی های محبوب</h2>
+       <div class="grid grid-cols-2  md:grid-cols-4  gap-4">
+               <a href="#"  class="group  flex  flex-col  p-6  bg-white  dark:bg-[#1a2632] rounded-xl border  border-gray-100  dark:border-gray-700  hover:border-primary/50  hover:shadow-lg  transition-all">
+                  <div   class="size-12  rounded-lg  bg-blue-50  dark:bg-blue-900/20 text-primary  flex  items-center  justify-center mb-4   group-hover:scale-110  transition-transform">
+                     <span  class="material-symbols-outlined  text-3xl">code</span>
+                  </div>
+                  <h3  class="font-bold  text-lg mb-1  group-hover:text-primary  transition-colors">برنامه نویسی</h3>
+                 <p  class="text-sm  text-gray-500 dark:text-gray-400">موقعیت شغلی 1230</p> 
+               </a>
+
+               <a href="#"  class="group  flex  flex-col  p-6  bg-white  dark:bg-[#1a2632] rounded-xl border  border-gray-100  dark:border-gray-700  hover:border-primary/50  hover:shadow-lg  transition-all">
+                  <div   class="size-12  rounded-lg  bg-red-50  dark:bg-blue-900/20 text-primary  flex  items-center  justify-center mb-4   group-hover:scale-110  transition-transform">
+                     <span  class="material-symbols-outlined  text-3xl">shopping_cart_checkout</span>
+                  </div>
+                  <h3  class="font-bold  text-lg mb-1  group-hover:text-primary  transition-colors">مارکتینگ</h3>
+                 <p  class="text-sm  text-gray-500 dark:text-gray-400">موقعیت شغلی 1230</p> 
+               </a>
+
+               <a href="#"  class="group  flex  flex-col  p-6  bg-white  dark:bg-[#1a2632] rounded-xl border  border-gray-100  dark:border-gray-700  hover:border-primary/50  hover:shadow-lg  transition-all">
+                  <div   class="size-12  rounded-lg  bg-yellow-50  dark:bg-blue-900/20 text-primary  flex  items-center  justify-center mb-4   group-hover:scale-110  transition-transform">
+                     <span  class="material-symbols-outlined  text-3xl">palette</span>
+                  </div>
+                  <h3  class="font-bold  text-lg mb-1  group-hover:text-primary  transition-colors">طراحی وهنر</h3>
+                 <p  class="text-sm  text-gray-500 dark:text-gray-400">موقعیت شغلی 1230</p> 
+               </a>
+
+               <a href="#"  class="group  flex  flex-col  p-6  bg-white  dark:bg-[#1a2632] rounded-xl border  border-gray-100  dark:border-gray-700  hover:border-primary/50  hover:shadow-lg  transition-all">
+                  <div   class="size-12  rounded-lg  bg-green-50  dark:bg-blue-900/20 text-primary  flex  items-center  justify-center mb-4   group-hover:scale-110  transition-transform">
+                     <span  class="material-symbols-outlined  text-3xl">format_image_right</span>
+                  </div>
+                  <h3  class="font-bold  text-lg mb-1  group-hover:text-primary  transition-colors">مال و حسابداری</h3>
+                 <p  class="text-sm  text-gray-500 dark:text-gray-400">موقعیت شغلی 1230</p> 
+               </a>
+
+               <a href="#"  class="group  flex  flex-col  p-6  bg-white  dark:bg-[#1a2632] rounded-xl border  border-gray-100  dark:border-gray-700  hover:border-primary/50  hover:shadow-lg  transition-all">
+                  <div   class="size-12  rounded-lg  bg-red-100  dark:bg-blue-900/20 text-primary  flex  items-center  justify-center mb-4   group-hover:scale-110  transition-transform">
+                     <span  class="material-symbols-outlined  text-3xl">school</span>
+                  </div>
+                  <h3  class="font-bold  text-lg mb-1  group-hover:text-primary  transition-colors">آموزش</h3>
+                 <p  class="text-sm  text-gray-500 dark:text-gray-400">موقعیت شغلی 1230</p> 
+               </a>
+
+               <a href="#"  class="group  flex  flex-col  p-6  bg-white  dark:bg-[#1a2632] rounded-xl border  border-gray-100  dark:border-gray-700  hover:border-primary/50  hover:shadow-lg  transition-all">
+                  <div   class="size-12  rounded-lg  bg-green-100  dark:bg-blue-900/20 text-primary  flex  items-center  justify-center mb-4   group-hover:scale-110  transition-transform">
+                     <span  class="material-symbols-outlined  text-3xl">architecture</span>
+                  </div>
+                  <h3  class="font-bold  text-lg mb-1  group-hover:text-primary  transition-colors">مهندسی</h3>
+                 <p  class="text-sm  text-gray-500 dark:text-gray-400">موقعیت شغلی 1230</p> 
+               </a>
+
+               <a href="#"  class="group  flex  flex-col  p-6  bg-white  dark:bg-[#1a2632] rounded-xl border  border-gray-100  dark:border-gray-700  hover:border-primary/50  hover:shadow-lg  transition-all">
+                  <div   class="size-12  rounded-lg  bg-orange-100  dark:bg-blue-900/20 text-primary  flex  items-center  justify-center mb-4   group-hover:scale-110  transition-transform">
+                     <span  class="material-symbols-outlined  text-3xl">phone_in_talk</span>
+                  </div>
+                  <h3  class="font-bold  text-lg mb-1  group-hover:text-primary  transition-colors">پشتیبانی مشتریان</h3>
+                 <p  class="text-sm  text-gray-500 dark:text-gray-400">موقعیت شغلی 1230</p> 
+               </a>
+
+               <a href="#"  class="group  flex  flex-col  p-6  bg-white  dark:bg-[#1a2632] rounded-xl border  border-gray-100  dark:border-gray-700  hover:border-primary/50  hover:shadow-lg  transition-all">
+                  <div   class="size-12  rounded-lg  bg-orange-200  dark:bg-blue-900/20 text-primary  flex  items-center  justify-center mb-4   group-hover:scale-110  transition-transform">
+                     <span  class="material-symbols-outlined  text-3xl">person</span>
+                  </div>
+                  <h3  class="font-bold  text-lg mb-1  group-hover:text-primary  transition-colors">منابع انسانی</h3>
+                 <p  class="text-sm  text-gray-500 dark:text-gray-400">موقعیت شغلی 1230</p> 
+               </a>
+       </div>
+   </div>
+</section>
+
+<!--feature-->
+ <section  class="py-16  bg-white  dark:bg-[#1a2632]">
+   <div class="max-w-[1280px]  mx-auto px-4 sm:px-6  lg:px-8">
+   
+      <div  class="flex justify-between  items-center  mb-8">
+           <h2  class="text-2xl font-bold  text-[#111418]  dark:text-white  flex items-center  gap-2">
+              <span  class="material-symbols-outlined   text-amber-500">star</span>
+              فرصت های شغلی ویژه
+           </h2>
+           <a href="#"  class="text-primary  text-sm font-bold  flex items-center  gap-1 hover:gap-2   transition-all">مشاهده همه
+            <span  class="material-symbols-outlined  text-sm">arrow_back</span>
+           </a>
+      </div>
+
+
+      <div   class="grid grid-cols-1 md:grid-cols-2   lg:grid-cols-3  gap-6">
+           <div  class="bg-white  dark:bg-[#1f2b37]   rounded-xl p-6  border  border-amber-200 dark:border-amber-900  shadow-sm relative  overflow-x-hidden group">
+               <div  class="absolute  top-0  right-0  bg-amber-400  text-white  text-xs font-bold   px-3 py-3 rounded-bl-lg  z-10">متن ویژه</div>
+               <div  class="flex items-start   justify-between  mb-4">
+                  <div  class="size-14 rounded-lg  bg-gray-50  dark:bg-gray-800 mt-6  p-2 border  border-gray-100  dark:border-gray-700">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 36 36"><title>1st-place-medal</title><path fill="#55acee" d="m18 8l-7-8H0l14 17l11.521-4.75z"/><path fill="#3b88c3" d="m25 0l-7 8l5.39 7.312l1.227-1.489L36 0z"/><path fill="#ffac33" d="M23.205 16.026c.08-.217.131-.448.131-.693a2 2 0 0 0-2-2h-6.667a2 2 0 0 0-2 2c0 .245.05.476.131.693c-3.258 1.826-5.464 5.307-5.464 9.307C7.335 31.224 12.111 36 18.002 36s10.667-4.776 10.667-10.667c0-4-2.206-7.481-5.464-9.307"/><path fill="#9e5200" d="M19.404 18.6h-1.721l-2.73 2.132a.53.53 0 0 0-.112.28v1.178c0 .186.15.354.337.354h1.795v8.414c0 .188.15.355.355.355h2.076c.186 0 .336-.168.336-.355V18.954c0-.186-.149-.354-.336-.354"/></svg>
+                  </div>
+                  <span  class="bg-blue-50  dark:bg-blue-900/30  text-primary  text-xs font-medium  px-2  py-1  rounded">تمام وقت</span>
+               </div>
+               <h3 class="font-bold text-lg  mb-1 group-hover:text-primary  transition-colors">برنامه نویس ارشد فرانت اند</h3>
+               <p  class="text-sm  text-gray-500  dark:text-gray-400 mb-4">شرکت های فناوری داده پرداز</p>
+               <div  class="flex flex-wrap  gap-2  mb-6">
+                  <span   class="flex items-center  gap-1  text-xs  text-gray-500  dark:text-gray-400 bg-gray-50  dark:bg-gray-800 px-2 py-1 rounded">
+                       <span  class="material-symbols-outlined  !text-[14px]">location_on</span>
+                       تهران
+                  </span>
+                  <span   class="flex items-center  gap-1  text-xs  text-gray-500  dark:text-gray-400 bg-gray-50  dark:bg-gray-800 px-2 py-1 rounded">
+                       <span  class="material-symbols-outlined  !text-[14px]">payments</span>
+                       35-50 میلیون
+                  </span>
+
+                  <span   class="flex items-center  gap-1  text-xs  text-green-600  dark:text-green-400 bg-green-50  dark:bg-green-900/20 px-2 py-1 rounded">
+                       <span  class="material-symbols-outlined  !text-[14px]">wifi</span>
+                         ترکیبی/ هیبرید
+                  </span>
+
+               </div>
+               <button  class="w-full  py-2.5 rounded-lg border border-primary  text-primary  font-bold  hover:bg-primary  hover:text-white  transition-all  text-sm">مشاهده و ارسال رزومه</button>
+        </div>
+
+       <!--vip cart2-->
+
+           <div  class="bg-white  dark:bg-[#1f2b37]   rounded-xl p-6  border  border-amber-200 dark:border-amber-900  shadow-sm relative  overflow-x-hidden group">
+               <div  class="absolute  top-0  right-0  bg-amber-400  text-white  text-xs font-bold   px-3 py-3 rounded-bl-lg  z-10">متن ویژه</div>
+               <div  class="flex items-start   justify-between  mb-4">
+                  <div  class="size-14 rounded-lg  bg-gray-50  dark:bg-gray-800 mt-6  p-2 border  border-gray-100  dark:border-gray-700">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="3em" height="3em" viewBox="0 0 512 512"><title>barometer</title><circle cx="256" cy="256" r="144" fill="none" stroke="#475569" stroke-miterlimit="10" stroke-width="12"/><path fill="none" stroke="#475569" stroke-linecap="round" stroke-linejoin="round" stroke-width="6" d="M256 200v-48m108 104h-48m-116 0h-48m180-68l-24 24m-104 0l-24-24m128 112l24 24m-152 0l24-24"/><circle cx="256" cy="256" r="24" fill="#ef4444"/><path fill="none" stroke="#ef4444" stroke-linecap="round" stroke-miterlimit="10" stroke-width="12" d="M256 284V164"><animateTransform attributeName="transform" calcMode="spline" dur="6s" keySplines=".42, 0, .58, 1; .42, 0, .58, 1; .42, 0, .58, 1; .42, 0, .58, 1; .42, 0, .58, 1; .42, 0, .58, 1" keyTimes="0; .17; .25; .42; .5; .67; 1" repeatCount="indefinite" type="rotate" values="-54 256 256; -15 256 256; -36 256 256; 36 256 256; 10 256 256; 115 256 256; -54 256 256"/></path></svg>
+                  </div>
+                  <span  class="bg-blue-50  dark:bg-blue-900/30  text-primary  text-xs font-medium  px-2  py-1  rounded">تمام وقت</span>
+               </div>
+               <h3 class="font-bold text-lg  mb-1 group-hover:text-primary  transition-colors">طراح رابط کاربری(UI/UX)</h3>
+               <p  class="text-sm  text-gray-500  dark:text-gray-400 mb-4">آژانس دیجیتال خلاق</p>
+               <div  class="flex flex-wrap  gap-2  mb-6">
+                  <span   class="flex items-center  gap-1  text-xs  text-gray-500  dark:text-gray-400 bg-gray-50  dark:bg-gray-800 px-2 py-1 rounded">
+                       <span  class="material-symbols-outlined  !text-[14px]">location_on</span>
+                      شیراز
+                  </span>
+                  <span   class="flex items-center  gap-1  text-xs  text-gray-500  dark:text-gray-400 bg-gray-50  dark:bg-gray-800 px-2 py-1 rounded">
+                       <span  class="material-symbols-outlined  !text-[14px]">payments</span>
+                       35-50 میلیون
+                  </span>
+
+                  <span   class="flex items-center  gap-1  text-xs  text-green-600  dark:text-green-400 bg-green-50  dark:bg-green-900/20 px-2 py-1 rounded">
+                       <span  class="material-symbols-outlined  !text-[14px]">wifi</span>
+                         ترکیبی/ هیبرید
+                  </span>
+
+               </div>
+               <button  class="w-full  py-2.5 rounded-lg border border-primary  text-primary  font-bold  hover:bg-primary  hover:text-white  transition-all  text-sm">مشاهده و ارسال رزومه</button>
+        </div>
+
+        <!--vip cart3-->
+
+            <div  class="bg-white  dark:bg-[#1f2b37]   rounded-xl p-6  border  border-amber-200 dark:border-amber-900  shadow-sm relative  overflow-x-hidden group">
+               <div  class="absolute  top-0  right-0  bg-amber-400  text-white  text-xs font-bold   px-3 py-3 rounded-bl-lg  z-10">متن ویژه</div>
+               <div  class="flex items-start   justify-between  mb-4">
+                  <div  class="size-14 rounded-lg  bg-gray-50  dark:bg-gray-800 mt-6  p-2 border  border-gray-100  dark:border-gray-700">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="2em" height="2em" viewBox="0 0 24 24"><title>neurology-24px</title><g fill="currentColor"><path d="M7 9.015C6.32 10 6.5 11.5 8 12c0 0 6 0 7-1.5s-.5-5-2-3.5s-2.5-1-3.5.5s-1.82.53-2.5 1.515"/><path fill-rule="evenodd" d="M12 4c-4.118 0-7.5 2.709-7.5 6.5c0 1.824.997 3.06 2.1 3.887c.306.23.614.423.9.581V14a2.9 2.9 0 0 1 .207-1.043l-.023-.008c-1.053-.351-1.73-1.101-1.969-2.005c-.228-.866-.03-1.786.462-2.497a2.1 2.1 0 0 1 1.007-.809c.263-.099.563-.142.716-.164l.068-.01a.8.8 0 0 0 .305-.093c.072-.043.209-.146.395-.426c.379-.568.907-.945 1.59-.945c.473 0 .92.204 1.15.309l.06.027c.299.133.413.164.493.164h.002c.018 0 .118.005.33-.207a2.2 2.2 0 0 1 1.026-.606a1.83 1.83 0 0 1 1.153.094c.652.273 1.092.861 1.36 1.397c.281.563.457 1.231.487 1.886c.03.644-.08 1.38-.487 1.99c-.247.372-.601.631-.936.816c-.343.19-.732.337-1.124.455c-.785.235-1.695.384-2.532.48c-.504.059-.994.1-1.434.128q-.005.038-.013.076c-.032.158-.082.3-.118.398l-.053.14l-.048.128A1 1 0 0 0 9.5 14v6a1 1 0 1 1-2 0v-2.809l-.192-.084a10 10 0 0 1-1.908-1.12c-1.397-1.047-2.9-2.81-2.9-5.487C2.5 5.291 7.118 2 12 2c2.616 0 4.486 1.316 5.665 2.563a10.5 10.5 0 0 1 1.629 2.285a6 6 0 0 1 .108.22l.008.017l.002.005l.001.002s0 .002-.913.408l.914-.406q.024.054.042.112l2 6.5A1 1 0 0 1 20.5 15h-2v3.5a1 1 0 0 1-1 1h-3v.5a1 1 0 1 1-2 0v-1.5a1 1 0 0 1 1-1h3V14a1 1 0 0 1 1-1h1.646l-1.581-5.138l-.048-.097a8.5 8.5 0 0 0-1.306-1.828C15.264 4.934 13.884 4 12 4m-3.822 6.998h.064a29 29 0 0 0 2.768-.178c.788-.092 1.565-.224 2.187-.41q.466-.143.731-.29q.13-.072.188-.124c.04-.034.053-.052.052-.05c.092-.14.171-.404.153-.791a2.8 2.8 0 0 0-.278-1.083a1.6 1.6 0 0 0-.228-.347l-.061-.06l-.047.042c-.529.529-1.116.793-1.746.793c-.549 0-1.02-.21-1.288-.329l-.017-.007a8 8 0 0 0-.309-.132l-.015.023c-.314.47-.655.808-1.038 1.036a2.8 2.8 0 0 1-1.001.347l-.229.036a1 1 0 0 0-.174.036q-.01.003-.008.004a.3.3 0 0 0-.06.07a1.06 1.06 0 0 0-.173.85c.051.194.186.413.529.564m5.632-3.373h-.002z" clip-rule="evenodd"/></g></svg>
+                  </div>
+                  <span  class="bg-blue-50  dark:bg-blue-900/30  text-primary  text-xs font-medium  px-2  py-1  rounded">تمام وقت</span>
+               </div>
+               <h3 class="font-bold text-lg  mb-1 group-hover:text-primary  transition-colors">مدیر محصول(product manager)</h3>
+               <p  class="text-sm  text-gray-500  dark:text-gray-400 mb-4">استارتاپ فین تک</p>
+               <div  class="flex flex-wrap  gap-2  mb-6">
+                  <span   class="flex items-center  gap-1  text-xs  text-gray-500  dark:text-gray-400 bg-gray-50  dark:bg-gray-800 px-2 py-1 rounded">
+                       <span  class="material-symbols-outlined  !text-[14px]">location_on</span>
+                      اصفهان
+                  </span>
+                  <span   class="flex items-center  gap-1  text-xs  text-gray-500  dark:text-gray-400 bg-gray-50  dark:bg-gray-800 px-2 py-1 rounded">
+                       <span  class="material-symbols-outlined  !text-[14px]">payments</span>
+                       35-50 میلیون
+                  </span>
+
+                  <span   class="flex items-center  gap-1  text-xs  text-green-600  dark:text-green-400 bg-green-50  dark:bg-green-900/20 px-2 py-1 rounded">
+                       <span  class="material-symbols-outlined  !text-[14px]">wifi</span>
+                         ترکیبی/ هیبرید
+                  </span>
+
+               </div>
+               <button  class="w-full  py-2.5 rounded-lg border border-primary  text-primary  font-bold  hover:bg-primary  hover:text-white  transition-all  text-sm">مشاهده و ارسال رزومه</button>
+        </div>
+
+      </div><!--grid-->
+
+   </div>
+
+ </section>
+
+ <!--how it works-->
+ <section  class="py-16 bg-blue-50 dark:bg-[#15202b]">
+   <div  class="max-w-[1280px]  mx-auto px-4 sm:px-6  lg:px-8  text-center">
+        <h2 class="text-2xl md:text-3xl font-bold  mb-12  text-[#111418]   dark:text-white">چگونه کار میکند؟</h2>
+        <div class="relative  grid grid-cols-1 md:grid-cols-3  gap-8">
+             <div class="hidden  md:block  absolute top-12  right-[16%]  left-[16%] h-0.5  border-t-2  border-dashed  border-gray-300 dark:border-gray-600  z-0"></div>
+             <!--step1-->
+             <div  class="relative  z-10  flex  flex-col  items-center">
+                <div  class="size-24  rounded-full  bg-white dark:bg-[#1a2632]  shadow-lg  flex  items-center  justify-center mb-6   text-primary border-4 border-blue-100 dark:border-blue-900  hover:bg-amber-500">
+                  <span  class="material-symbols-outlined">person_add</span>
+                </div>
+                <h3  class="text-xl font-bold  mb-3">1.ساخت پروفایل</h3>
+                <p  class="text-gray-500  dark:text-gray-400 max-w-xs">رزومه  خود را بسازید</p>
+             </div>   
+
+             <div  class="relative  z-10  flex  flex-col  items-center">
+                <div  class="size-24  rounded-full  bg-white dark:bg-[#1a2632]  shadow-lg  flex  items-center  justify-center mb-6   text-primary border-4 border-blue-100 dark:border-blue-900   hover:bg-amber-500">
+                  <span  class="material-symbols-outlined">search</span>
+                </div>
+                <h3  class="text-xl font-bold  mb-3">2.جستجوی شغل</h3>
+                <p  class="text-gray-500  dark:text-gray-400 max-w-xs">از بین هزاران آگهی شغلی جستجو کنید</p>
+             </div>   
+
+             <div  class="relative  z-10  flex  flex-col  items-center">
+                <div  class="size-24  rounded-full  bg-white dark:bg-[#1a2632]  shadow-lg  flex  items-center  justify-center mb-6   text-primary border-4 border-blue-100 dark:border-blue-900   hover:bg-amber-500">
+                  <span  class="material-symbols-outlined">star</span>
+                </div>
+                <h3  class="text-xl font-bold  mb-3">3.استخدام شوید</h3>
+                <p  class="text-gray-500  dark:text-gray-400 max-w-xs">درخواست دهید و مصاحبه کنید و شغل رویایی خود را بدست اورید</p>
+             </div>   
+        </div><!--div relative-->
+   </div>
+ </section>
+
+<!--recent job list-->
+<section  class="py-16  bg-background-light  dark:bg-background-dark">
+   <div  class="max-w-[1280px]    mx-auto  px-4  sm:px-6  lg:px-8">
+       
+     <h2  class="text-2xl  font-bold  mb-8  text-[#111418]  dark:text-white">جدیدترین اگهی ها</h2>
+     <div  class="flex flex-col  gap-4">
+         <!--job item 1-->
+         <div class="bg-white  dark:bg-[#1a2632] p-4  md:p-6  rounded-xl  border 
+          border-gray-100  dark:border-gray-700 shadow-sm  hover:shadow-md 
+          transition-shadow flex flex-col  md:flex-row  items-start md:items-center  gap-4">
+           <div  class="size-16 rounded-lg  bg-gray-50 dark:bg-gray-800  shrink-0 flex  items-center  justify-center border border-gray-100  dark:border-gray-700">
+            <img  class="size-10 object-contain rounded-md " src="https://jobvision.ir/blog/wp-content/uploads/2021/04/content-production-in-home.jpg">
+         </div>
+         <div class="flex-grow">
+            <h3  class="font-bold  text-lg text-[#111418]  dark:text-white  mb-1">کارشناس تولید محتوا</h3>
+            <div  class="flex  flex-wrap  gap-x-4   gap-y-2  text-sm text-gray-500  dark:text-gray-400">
+               <span  class="flex  items-center  gap-1">
+                  <span class="material-symbols-outlined  text-xs">apartment</span>شرکت دیجی تک
+               </span>
+              <span  class="flex  items-center  gap-1">
+                  <span class="material-symbols-outlined  text-xs">location_on</span>تهران جردن
+              </span>
+              <span  class="flex  items-center  gap-1">
+                  <span class="material-symbols-outlined  text-xs">schedule</span>3 ساعت پیش
+              </span>
+            </div>
+         </div>
+         <div  class="flex flex-col  sm:flex-row items-center gap-3 w-full md:w-auto  mt-2 md:mt-0">
+             <span class="font-medium  text-gray-700  dark:text-gray-300">12 - 15 میلیون</span>
+             <button class="bg-primary/10 hover:bg-primary hover:text-white text-primary font-bold py-2 px-6 rounded-lg  transition-colors  w-full sm:w-auto text-sm ">ارسال سریع</button>
+
+         </div>
+         </div>
+
+         <!--job item 2-->
+  
+         <div class="bg-white  dark:bg-[#1a2632] p-4  md:p-6  rounded-xl  border 
+          border-gray-100  dark:border-gray-700 shadow-sm  hover:shadow-md 
+          transition-shadow flex flex-col  md:flex-row  items-start md:items-center  gap-4">
+           <div  class="size-16 rounded-lg  bg-gray-50 dark:bg-gray-800  shrink-0 flex  items-center  justify-center border border-gray-100  dark:border-gray-700">
+            <img  class="size-10 object-contain rounded-md " src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4GbkDFkmtAQUb-jTBCIkhc36imLMK5K4u5kxImdOwbdUxlV9CpamsQFc&s=10">
+         </div>
+         <div class="flex-grow">
+            <h3  class="font-bold  text-lg text-[#111418]  dark:text-white  mb-1">حسابدار صنعتی</h3>
+            <div  class="flex  flex-wrap  gap-x-4   gap-y-2  text-sm text-gray-500  dark:text-gray-400">
+               <span  class="flex  items-center  gap-1">
+                  <span class="material-symbols-outlined  text-xs">apartment</span>گروه صنعتی فولاد
+               </span>
+              <span  class="flex  items-center  gap-1">
+                  <span class="material-symbols-outlined  text-xs">location_on</span>اصفهان
+              </span>
+              <span  class="flex  items-center  gap-1">
+                  <span class="material-symbols-outlined  text-xs">schedule</span>3 ساعت پیش
+              </span>
+            </div>
+         </div>
+         <div  class="flex flex-col  sm:flex-row items-center gap-3 w-full md:w-auto  mt-2 md:mt-0">
+             <span class="font-medium  text-gray-700  dark:text-gray-300">12 - 15 میلیون</span>
+             <button class="bg-primary/10 hover:bg-primary hover:text-white text-primary font-bold py-2 px-6 rounded-lg  transition-colors  w-full sm:w-auto text-sm ">ارسال سریع</button>
+
+         </div>
+         </div>
+
+         <!--job item 3-->
+
+          <!--job item 1-->
+         <div class="bg-white  dark:bg-[#1a2632] p-4  md:p-6  rounded-xl  border 
+          border-gray-100  dark:border-gray-700 shadow-sm  hover:shadow-md 
+          transition-shadow flex flex-col  md:flex-row  items-start md:items-center  gap-4">
+           <div  class="size-16 rounded-lg  bg-gray-50 dark:bg-gray-800  shrink-0 flex  items-center  justify-center border border-gray-100  dark:border-gray-700">
+            <img  class="size-10 object-contain rounded-md " src="https://hircana.com/upload/upload/1660040531.jpg">
+         </div>
+         <div class="flex-grow">
+            <h3  class="font-bold  text-lg text-[#111418]  dark:text-white  mb-1">ادمین اینستاگرام</h3>
+            <div  class="flex  flex-wrap  gap-x-4   gap-y-2  text-sm text-gray-500  dark:text-gray-400">
+               <span  class="flex  items-center  gap-1">
+                  <span class="material-symbols-outlined  text-xs">apartment</span>فروشگاه انلاین
+               </span>
+              <span  class="flex  items-center  gap-1">
+                  <span class="material-symbols-outlined  text-xs">location_on</span>تهران جردن
+              </span>
+              <span  class="flex  items-center  gap-1">
+                  <span class="material-symbols-outlined  text-xs">schedule</span>3 ساعت پیش
+              </span>
+            </div>
+         </div>
+         <div  class="flex flex-col  sm:flex-row items-center gap-3 w-full md:w-auto  mt-2 md:mt-0">
+             <span class="font-medium  text-gray-700  dark:text-gray-300">12 - 15 میلیون</span>
+             <button class="bg-primary/10 hover:bg-primary hover:text-white text-primary font-bold py-2 px-6 rounded-lg  transition-colors  w-full sm:w-auto text-sm ">ارسال سریع</button>
+
+         </div>
+         </div>
+
+     </div>
+     <div  class="mt-9  text-center">
+       <button  class="text-gray-600  dark:text-gray-300  font-medium  hover:text-primary transition-colors  flex items-center  gap-2 mx-auto">مشاهده همه آگهی ها
+         <span  class="material-symbols-outlined  text-lg">arrow_back</span>
+       </button>
+
+     </div>
+   </div><!--container 1280-->
+</section>
+<!--top employers-->
+<section  class="py-12 bg-white dark:bg-[#1f2b37]  border-y border-gray-100 dark:border-gray-700">
+   <div  class="max-w-[1280px] mx-auto  px-4 mb-6 ">
+      <h2  class="text-xl font-bold  text-center  text-gray-500  dark:text-gray-400">شرکت های برتری که به ما  اعتماد دارند</h2>
+   </div>
+   <div class="flex gap-12 items-center  px-4  justify-center  flex-wrap opacity-70">
+       <div  class="flex items-center  gap-2  text-xl font-bold  text-gray-400"> 
+           <span  class="material-symbols-outlined  text-4xl">local_shipping</span>Digikala
+       </div>
+
+       <div  class="flex items-center  gap-2  text-xl font-bold  text-gray-400"> 
+           <span  class="material-symbols-outlined  text-4xl">directions_car</span>Snapp
+       </div>
+
+       <div  class="flex items-center  gap-2  text-xl font-bold  text-gray-400"> 
+           <span  class="material-symbols-outlined  text-4xl">movie</span>Filimo
+       </div>
+
+      <div  class="flex items-center  gap-2  text-xl font-bold  text-gray-400"> 
+           <span  class="material-symbols-outlined  text-4xl">restaurant</span>CafeBazar
+       </div>
+
+
+   </div>
+</section>
+
+
+<!--dual CTA-->
+<section  class="py-16 bg-background-light   dark:bg-background-dark">
+   <div  class="max-w-[1280px]  mx-auto  px-4 sm:px-6  lg:px-8">
+      <div  class="grid md:grid-cols-2  gap-6">
+             <!--1-->
+             <div  class="bg-gradient-to-br from-blue-600  to-indigo-700  rounded-2xl  p-8 md:p-12 text-white relative flex flex-col justify-between h-80">
+                <div>
+                   <h2  class="text-3xl  font-bold mb-4">کارجو هستید؟</h2>
+                   <p  class="text-blue-100  mb-8  max-w-md  text-lg">با ساخت رزومه حرفه ای شانس استخدام خود را دوبرابر کنید</p>
+                   <button  class="bg-white text-primary  hover:bg-gray-200  font-bold py-3 px-8  rounded-lg shadow-lg transition-colors">ساخت رزومه آنلاین</button>
+                  </div>
+                  <div class="absolute -bottom-10 -left-10 size-48  bg-white/10  rounded-full"></div>
+                  <div  class="absolute top-10 -right-10 size-32  bg-white/10 rounded-full"></div>
+             </div>
+             <!--2-->
+
+             <div  class="bg-white dark:bg-[#1a2632]  border border-gray-200  dark:border-gray-700  rounded-2xl p-8  md:p-12  relative  flex  flex-col justify-between h-80">
+                <div>
+                  <h2  class="text-3xl  font-bold mb-4  text-[#111418]  dark:text-white">کارفرما هستید؟</h2>
+                  <p  class="text-gray-600 dark:text-gray-400  mb-8  max-w-md  text-lg">به جمع 10000 شرکت برتر بپیوندید و بهترین استعدادها را استخدام کنید</p>
+                   <button  class="bg-gray-900  dark:bg-gray-700  hover:bg-gray-800  dark:hover:bg-gray-600  text-white  font-bold  py-3 px-8  rounded-lg  shadow-lg  transition-colors">ثبت شرکت و آگهی</button>
+               </div>
+               <span  class="material-symbols-outlined absolute  -bottom-4  left-4  !text-[180px] text-gray-50  dark:text-gray-800 opacity-50 rotate-12">apartment</span>
+
+             </div>
+
+
+      </div><!--grdi-->
+   </div>
+</section>
+
+<!--blog-->
+<section  class="py-16  bg-white  dark:bg-[#1a2632]">
+   <div  class="max-w-[1280px]  mx-auto px-4 sm:px-6  lg-px-8">
+       <div  class="flex justify-between  items-center  mb-8">
+          <h2  class="text-2xl font-bold text-[#111418]  dark:text-white">مجله شغلی و آموزشی</h2>
+          <a href="#"  class="text-primary  text-sm  font-bold  flex  items-center  gap-1  hover:gap-2 transition-all">مشاهده همه مقالات<span  class="material-symbols-outlined  text-sm">arrow_back</span></a>
+
+       </div>
+
+       <div  class="grid  grid-cols-1  md:grid-cols-3  gap-8">
+           <!--article 1-->
+           <article  class="flex flex-col group  cursor-pointer">
+              <div class="overflow-hidden  rounded-xl mb-4 h-56">
+                 <img  class="w-full h-full object-cover  group-hover:scale-105  transition-transform  duration-300"
+                    src="https://parsstock.ir/images/UploadedMedias/8b4af5a5-b216-4052-95c7-5865bae3c45b.jpg">
+              </div>
+              <div  class="flex gap-2 mb-2">
+                  <span class="text-xs font-semibold text-primary  bg-primary/10 px-2  py-1  rounded">مصاحبه شغلی</span>
+                 <span class="text-xs   text-gray-500 mt-1">5 دقیقه مطالعه</span>
+
+               </div>
+               <h3  class="font-bold  text-xl mb-2 text-[#111418]  dark:text-white  group-hover:text-primary  transition-colors">سوالات متداول در مصاحبه استخدامی 1404</h3>
+               <p   class="text-gray-500   dark:text-gray-400  text-sm  line-clamp-2">در این مقاله به مهم ترین سوالاتی که کارفرمایان در سال جدید می پرسند می پردازیم</p>
+            </article>
+            <!--article 2-->
+
+           <article  class="flex flex-col group  cursor-pointer">
+              <div class="overflow-hidden  rounded-xl mb-4 h-56">
+                 <img  class="w-full h-full object-cover  group-hover:scale-105  transition-transform  duration-300"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrQty5jAmvG0hf1xFDmHUnabDFwlZuE9Geutcl0SOcH1Z67YohVR8FCN2x&s=10">
+              </div>
+              <div  class="flex gap-2 mb-2">
+                  <span class="text-xs font-semibold text-primary  bg-primary/10 px-2  py-1  rounded">رزومه نویسی</span>
+                 <span class="text-xs   text-gray-500 mt-1">5 دقیقه مطالعه</span>
+
+               </div>
+               <h3  class="font-bold  text-xl mb-2 text-[#111418]  dark:text-white  group-hover:text-primary  transition-colors">چگونه یک رزومه استاندارد برای شرکت ها ی تکنولوژی بنویسیم؟</h3>
+               <p   class="text-gray-500   dark:text-gray-400  text-sm  line-clamp-2">نکات کلیدی برای نوشتن رزومه ای که  از سیستم های فنی عبور کند</p>
+            </article>
+
+            <article  class="flex flex-col group  cursor-pointer">
+              <div class="overflow-hidden  rounded-xl mb-4 h-56">
+                 <img  class="w-full h-full object-cover  group-hover:scale-105  transition-transform  duration-300"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRewKUncAu3LGaCtCpU_p2xQgsQZ2yvq6Q1elHzSrwcRspw_5qMc1boIhsn&s=10">
+              </div>
+              <div  class="flex gap-2 mb-2">
+                  <span class="text-xs font-semibold text-primary  bg-primary/10 px-2  py-1  rounded">توسعه فردی</span>
+                 <span class="text-xs   text-gray-500 mt-1">5 دقیقه مطالعه</span>
+
+               </div>
+               <h3  class="font-bold  text-xl mb-2 text-[#111418]  dark:text-white  group-hover:text-primary  transition-colors">مهارت های نرم که شما را متمایز می کند</h3>
+               <p   class="text-gray-500   dark:text-gray-400  text-sm  line-clamp-2">علاوه بر مهارت هایفنی چه ویژگی های شخصیتی باعث موفقیت شغلی شما میشود</p>
+            </article>
+
+
+       </div>
+
+   </div>
+
+</section>
+
+<!--footer-->
+
+<footer  class="bg-background-light  dark:bg-background-dark  pt-16  border-t  border-gray-200  dark:border-gray-700">
+     <div  class="max-w-[1280px] px-4  sm:px-6  lg:px-8">
+        <div class="grid  grid-cols-1  md:grid-cols-2  lg:grid-cols-4  gap-8  mb-12">
+            <div>
+               <div  class="flex  items-center  gap-2 mb-6">
+                   <div  class="size-8  bg-primary rounded-lg flex items-center  justify-center  text-white">
+                       <span  class="material-symbols-outlined">work</span>
+                   </div>
+                   <span  class="text-xl  font-bold   text-[#111418]  dark:text-white">جاب فایندر</span>
+               </div>
+               <p  class="text-gray-500   dark:text-gray-400  text-sm mb-6">جاب فایندر پلتفرمی برای اتصال کارجویان با استعداد به شرکت های پیشرو است</p>
+              <div class="flex gap-4">
+               <a href="#"  class="text-gray-400 hover:text-primary"><i  class="material-symbols-outlined">public</i></a>
+                <a href="#"  class="text-gray-400 hover:text-primary"><i  class="material-symbols-outlined">mail</i></a>
+                 <a href="#"  class="text-gray-400 hover:text-primary"><i  class="material-symbols-outlined">send</i></a>
+                 
+              </div>
+            </div>
+            <!--links column 1-->
+            <div>
+               <h4  class="font-bold text-[#111418]  dark:text-white  mb-6">کارجویان</h4>
+               <ul  class="space-y-3  text-sm  text-gray-500 dark:text-gray-400">
+                    <li><a href="#"  class="hover:text-primary transition-colors">جستجوی مشاغل</a></li>
+                     <li><a href="#"  class="hover:text-primary transition-colors">ساخت رزومه</a></li>
+                     <li><a href="#"  class="hover:text-primary transition-colors">شرکت های برتر</a></li>
+                    <li><a href="#"  class="hover:text-primary transition-colors">ماشین حساب حقوق</a></li>
+               </ul>
+            </div>
+
+
+            <div>
+               <h4  class="font-bold text-[#111418]  dark:text-white  mb-6">کارفرمایان</h4>
+               <ul  class="space-y-3  text-sm  text-gray-500 dark:text-gray-400">
+                    <li><a href="#"  class="hover:text-primary transition-colors">درج اگهی استخدام</a></li>
+                     <li><a href="#"  class="hover:text-primary transition-colors">جستجوی رزومه</a></li>
+                     <li><a href="#"  class="hover:text-primary transition-colors">تعرفه ها</a></li>
+                    <li><a href="#"  class="hover:text-primary transition-colors">ازمون شخصیت شناسی</a></li>
+               </ul>
+            </div>
+
+           <!--app download-->
+           <div>
+                <h4  class="font-bold text-[#111418]  dark:text-white  mb-6">دانلود اپلیکیشن</h4>
+                <div  class="flex flex-col  gap-3 mb-8">
+                  <button  class="flex items-center  gap-3 bg-gray-900  dark:bg-white  dark:text-black  text-white  px-4 py-2 rounded-lg hover:opacity-75  transition-opacity">
+                     <span  class="material-symbols-outlined">android</span>
+                     <div  class="flex flex-col  items-start">
+                        <span  class="text-[10px]  uppercase">Get it from</span>
+                         <span  class="text-sm font-bold">Cafe Bazar</span>
+
+                     </div>
+                  </button>
+
+                </div>
+                <!--enamd-->
+                <div  class="bg-white p-2 rounded-lg border-gray-200 size-24  flex items-center  justify-center">
+                   <span  class="material-symbols-outlined text-4xl  text-blue-600">verified_user</span>
+                </div>
+           </div>
+
+
+        </div>
+     </div>
+</footer>
+
+</body>
+</html>
